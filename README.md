@@ -18,6 +18,9 @@ Gemacht für Menschen, denen Struktur hilft, ohne dass die App selbst Stress mac
 
 - 🗂️ **Mehrere Boards** (z. B. Zuhause, Uni, Arbeit) – und „Alle“ zeigt alles auf einen Blick
 - 🧩 **Eigene Spalten** pro Board, umbenennen und per Drag & Drop verschieben
+- ⭐ **Heute-Fokus**: bis zu 3 Karten für heute, mit dem nächsten kleinen Schritt, einklappbar
+- 🎲 **„Was jetzt?“-Würfel**: kann dich nicht entscheiden? Der Würfel schlägt dir eine Karte vor
+- ☑️ **Checklisten** direkt abhaken, mit Fortschritt auf der Karte und einem kleinen Glitzer, wenn alles erledigt ist
 - 🔁 **Routinen**: nach dem Erledigen, täglich, an Wochentagen, wöchentlich, monatlich oder jährlich – mit Vorschau und Ideen zum Antippen
 - 🚦 **Ampel**: Karten werden gelb und rot, wenn sie zu lange liegen bleiben; fällige Karten **leuchten** ab 2 Tage vorher
 - 🎁 **Wochenrückblick**: einmal pro Woche (ab Freitag, nie montags) ein kleines „Wrapped“ mit dem, was du geschafft hast
