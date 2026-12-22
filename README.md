@@ -3,7 +3,7 @@
 Eine kleine, gemütliche To-Do-App für Windows im Kanban-Stil: **Backlog · In Progress · On Hold · Done**.
 Gemacht für Menschen, denen Struktur hilft, ohne dass die App selbst Stress macht.
 
-![My Little To-Do im Kawaii-Design](screenshots/board-kawaii.png)
+![My Little To-Do im Design Kawaii dunkel](screenshots/board-kawaii-dark.png)
 
 ## Herunterladen
 
@@ -16,26 +16,33 @@ Gemacht für Menschen, denen Struktur hilft, ohne dass die App selbst Stress mac
 
 ## Was sie kann
 
-- 🔁 **Routinen**: wiederkehrende Aufgaben („Katzenklo sauber machen – alle 2 Tage“) tauchen von selbst im Backlog auf, X Tage nachdem du sie erledigt hast
-- 🚦 **Ampel**: Karten werden gelb und rot, wenn sie zu lange liegen bleiben, abhängig von der Priorität und vom Fälligkeitsdatum
-- 🔒 **Abhängigkeiten**: „erst das eine, dann das andere“; wartende Karten pausieren ihre Ampel
-- 📎 **Anhänge**: Links, Bilder (auch per Strg+V oder Drag & Drop) und Dateien
-- 🎉 **Kleine Belohnung**: Konfetti, wenn etwas auf Done landet
-- 💭 **Sanfte Erinnerungen**, wenn länger nichts passiert ist (abschaltbar)
-- ↩️ Rückgängig mit Strg+Z, Archiv, Suche, Fokus-Hinweis bei zu vielen Baustellen
-- 📥 **Trello-Import** (Board-Export als JSON) und Trello-kompatibler Export
-- 🤖 Optional mit **Claude** verbinden (MCP), um Karten per Chat anzulegen
+- 🗂️ **Mehrere Boards** (z. B. Zuhause, Uni, Arbeit) – und „Alle“ zeigt alles auf einen Blick
+- 🧩 **Eigene Spalten** pro Board, umbenennen und per Drag & Drop verschieben
+- 🔁 **Routinen**: nach dem Erledigen, täglich, an Wochentagen, wöchentlich, monatlich oder jährlich – mit Vorschau und Ideen zum Antippen
+- 🚦 **Ampel**: Karten werden gelb und rot, wenn sie zu lange liegen bleiben; fällige Karten **leuchten** ab 2 Tage vorher
+- 🎁 **Wochenrückblick**: einmal pro Woche (ab Freitag, nie montags) ein kleines „Wrapped“ mit dem, was du geschafft hast
+- 🔒 **Abhängigkeiten**: „erst das eine, dann das andere“
+- 📎 **Anhänge**: Links, Bilder und Dateien, auch per Drag & Drop
+- 🔎 **Sortieren & Filtern** nach Ampel, Priorität, Fälligkeit
+- 🌍 **Sprachen**: Deutsch, English, Español, Français
+- 💭 **Sanfte Erinnerungen** und Benachrichtigung am Fälligkeitstag (abschaltbar)
+- 📥 **Trello-Import** und Trello-kompatibler Export
+- 🤖 Optional mit **Claude** verbinden (MCP)
 - 🔐 Alles bleibt **lokal auf deinem Rechner**: kein Konto, keine Cloud
 
-## Vier Designs
+## Sechs Designs
 
-| Hell | Dunkel |
+| Schlicht hell | Schlicht dunkel |
 |---|---|
 | ![Hell](screenshots/board-light.png) | ![Dunkel](screenshots/board-dark.png) |
+| **Morgenlicht** | **Mitternacht** |
+| ![Morgenlicht](screenshots/board-dawn.png) | ![Mitternacht](screenshots/board-midnight.png) |
 | **Kawaii** | **Kawaii dunkel** |
 | ![Kawaii](screenshots/board-kawaii.png) | ![Kawaii dunkel](screenshots/board-kawaii-dark.png) |
 
-![Karte im Kawaii-Design](screenshots/karte-kawaii.png)
+| Routinen | Wochenrückblick |
+|---|---|
+| ![Routinen](screenshots/routinen-kawaii-dark.png) | ![Wrapped](screenshots/wrapped-kawaii-dark.png) |
 
 ## Häufige Fragen
 
