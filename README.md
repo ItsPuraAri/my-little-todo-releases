@@ -21,6 +21,8 @@ Gemacht für Menschen, denen Struktur hilft, ohne dass die App selbst Stress mac
 - ⭐ **Heute-Fokus**: Karten für heute per Stern oder Drag & Drop, mit dem nächsten kleinen Schritt, einklappbar
 - 🎲 **„Was jetzt?“-Würfel**: kann dich nicht entscheiden? Der Würfel schlägt dir eine Karte vor
 - ☑️ **Checklisten** direkt abhaken, mit Fortschritt auf der Karte und einem kleinen Glitzer, wenn alles erledigt ist
+- 🔋 **Energie-Akku**: jede Karte hat einen Aufwand von Mini bis Ganzer Tag; der Akku zeigt, wie viel Energie heute noch übrig ist, und erinnert dich sanft, bevor du dich übernimmst
+- 📌 **Anpinnen**: wichtige Karten bleiben oben in der Spalte, egal wie sortiert oder gefiltert wird
 - 🔁 **Routinen**: nach dem Erledigen, täglich, an Wochentagen, wöchentlich, monatlich oder jährlich – mit Vorschau und Ideen zum Antippen
 - 🚦 **Ampel**: Karten werden gelb und rot, wenn sie zu lange liegen bleiben; fällige Karten **leuchten** ab 2 Tage vorher
 - 🎁 **Wochenrückblick**: einmal pro Woche (ab Freitag, nie montags) ein kleines „Wrapped“ mit dem, was du geschafft hast
